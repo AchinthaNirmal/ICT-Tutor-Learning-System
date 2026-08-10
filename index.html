@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT Tutor Learning Portal</title>
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="logo">AN</div><div><h1>Achintha Nirmal</h1><p><h2>With ICT</h2></p></div></div>
+  <nav><a href="#dashboard">Dashboard</a><a href="#courses">Courses</a><a href="#quiz">Quiz</a><a href="#progress">Progress</a></nav>
+  <div class="avatar">AN</div>
+</header>
+
+<main class="container">
+  <section class="hero" id="dashboard">
+    <div>
+      <span class="tag">LEARN • PRACTICE • IMPROVE</span>
+      <h2>The Best ICT Class In Sri Lanka</h2>
+      <p>Come and Learn Quality ICT With Achintha Nirmal</p>
+      <div class="actions"><a class="btn primary" href="#courses">Explore Courses</a><a class="btn secondary" href="#quiz">Take a Quiz</a></div>
+    </div>
+    <div class="hero-card">
+      <p>Today's Goal</p><h3>Complete 2 lessons</h3>
+      <div class="bar"><span style="width:50%"></span></div><small>1 of 2 lessons completed</small>
+    </div>
+  </section>
+
+  <section class="stats">
+    <article><span>📚</span><div><p>Lessons</p><strong>4</strong></div></article>
+    <article><span>✅</span><div><p>Completed Lessons</p><strong id="completedCount">0</strong></div></article>
+    <article><span>🧠</span><div><p>Quizzes Completed</p><strong id="quizCount">0</strong></div></article>
+    <article><span>📈</span><div><p>Overall Progress</p><strong id="progressPercent">0%</strong></div></article>
+  </section>
+
+  <section id="courses" class="section">
+    <div class="heading"><div><span class="tag">Lessons</span><h3>Choose a topic to continue learning</h3></div><p>This Lessons Created for GCE O/L Students</p></div>
+    <div class="courses">
+      <article class="course"><div class="icon teal">💻</div><span class="level">Beginner</span><h4>Introduction to ICT</h4><p>Learn the basic concepts of information and communication technology.</p><ul><li>ICT Fundamentals</li><li>Computer Systems</li><li>Digital Communication</li></ul><button class="lesson-btn" data-course="Introduction to ICT">Open Lesson</button></article>
+      <article class="course"><div class="icon orange">🖥️</div><span class="level">Beginner</span><h4>Computer Hardware</h4><p>Understand major hardware components and their functions.</p><ul><li>CPU & Memory</li><li>Storage Devices</li><li>Input & Output Devices</li></ul><button class="lesson-btn" data-course="Computer Hardware">Open Lesson</button></article>
+      <article class="course"><div class="icon blue">🌐</div><span class="level">Intermediate</span><h4>Networking Basics</h4><p>Explore how devices communicate across computer networks.</p><ul><li>Network Types</li><li>IP Addressing</li><li>Network Devices</li></ul><button class="lesson-btn" data-course="Networking Basics">Open Lesson</button></article>
+      <article class="course"><div class="icon purple">🧩</div><span class="level">Beginner</span><h4>HTML Basics</h4><p>Learn how simple web pages are structured using HTML.</p><ul><li>HTML Structure</li><li>Text & Links</li><li>Images & Lists</li></ul><button class="lesson-btn" data-course="HTML Basics">Open Lesson</button></article>
+    </div>
+  </section>
+
+  <section class="learning">
+    <div class="lesson-view"><span class="tag">LESSON VIEWER</span><h3 id="lessonTitle">Select a course</h3><p id="lessonText">Choose a course above to view a short lesson summary here.</p><div class="note"><strong>Study Note</strong><p id="lessonNote">Your lesson notes will appear here.</p></div><button id="completeLesson" class="btn primary" disabled>Mark Lesson as Completed</button></div>
+    <aside><span>💡</span><h4>Study Tip</h4><p>Read the lesson, write a short note, and then test yourself with the quiz.</p></aside>
+  </section>
+
+  <section id="quiz" class="section">
+    <div class="heading"><div><span class="tag">QUICK QUIZ</span><h3>Test your ICT knowledge</h3></div></div>
+    <form id="quizForm" class="quiz-card">
+      <div class="question"><p>1. Which component is known as the brain of the computer?</p><label><input type="radio" name="q1" value="a"> RAM</label><label><input type="radio" name="q1" value="b"> CPU</label><label><input type="radio" name="q1" value="c"> Monitor</label></div>
+      <div class="question"><p>2. Which language is used to structure a web page?</p><label><input type="radio" name="q2" value="a"> HTML</label><label><input type="radio" name="q2" value="b"> Python</label><label><input type="radio" name="q2" value="c"> SQL</label></div>
+      <div class="question"><p>3. Which device commonly connects devices in a local network?</p><label><input type="radio" name="q3" value="a"> Printer</label><label><input type="radio" name="q3" value="b"> Scanner</label><label><input type="radio" name="q3" value="c"> Switch</label></div>
+      <button class="btn quiz-btn" type="submit">Submit Quiz</button><div id="quizResult" class="result"></div>
+    </form>
+  </section>
+
+  <section id="progress" class="section">
+    <div class="heading"><div><span class="tag">PROGRESS</span><h3>Your learning progress</h3></div></div>
+    <div class="progress-card"><div class="progress-row"><div><strong>Overall Learning Progress</strong><p>Complete lessons and quizzes to improve your progress.</p></div><strong id="progressLabel">0%</strong></div><div class="bar large"><span id="overallProgressBar" style="width:0%"></span></div></div>
+  </section>
+</main>
+<footer>© 2026 Achintha Nirmal. All Rights Reserved.</footer>
+<script src="static/script.js"></script>
+</body>
+</html>
